@@ -1,0 +1,59 @@
+/* Base Page Reset and Typography Style */
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    line-height: 1.6; 
+    padding: 40px; 
+    background-color: #f4f6f9; /* Task 4: Feel free to change this background colour */
+    color: #333333; 
+}
+
+header { 
+    border-bottom: 3px solid #2c3e50; /* Task 4: Change this hex colour code to match your theme */
+    margin-bottom: 30px; 
+    padding-bottom: 10px;
+}
+
+h1 { 
+    color: #2c3e50; 
+}
+
+#introduction-box, #display-workspace { 
+    background: #ffffff; 
+    padding: 20px; 
+    border-radius: 8px; 
+    margin-bottom: 20px; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05); 
+}
+
+/* Custom Profile Layout Card Design Container */
+#fan-card { 
+    background: #ecf0f1; 
+    border-left: 5px solid #3498db; /* Task 4: Change this accent strip colour code */
+    padding: 20px; 
+    border-radius: 4px; 
+}
+
+#system-status { 
+    color: #7f8c8d; 
+    font-style: italic; 
+}
+
+/* Dynamic Inline Badges Format */
+.badge { 
+    display: inline-block; 
+    background: #3498db; /* Extension 3: Change this badge colour to look nice on your page */
+    color: #ffffff; 
+    padding: 4px 10px; 
+    margin: 4px; 
+    border-radius: 4px; 
+    font-size: 14px; 
+    font-weight: bold;
+}
+
+footer { 
+    margin-top: 50px; 
+    border-top: 1px solid #cccccc; 
+    padding-top: 20px; 
+    font-style: italic; 
+    color: #7f8c8d; 
+}
